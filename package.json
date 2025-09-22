@@ -3,9 +3,7 @@
   "version": "1.0.0",
   "description": "making a encoding and decoding function that encodes into morse code and decode from morse code",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "type": "module",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/BloomWare25/morse-code-encoder.git"
@@ -15,5 +13,8 @@
   "bugs": {
     "url": "https://github.com/BloomWare25/morse-code-encoder/issues"
   },
-  "homepage": "https://github.com/BloomWare25/morse-code-encoder#readme"
+  "homepage": "https://github.com/BloomWare25/morse-code-encoder#readme",
+  "dependencies": {
+    "commander": "^14.0.1"
+  }
 }
